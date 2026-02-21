@@ -1,0 +1,16 @@
+# VSCode
+.vscode/
+
+# Data
+data/
+
+# Notebook
+notebook/
+
+# PYTHON
+__pycache__/
+.env
+
+
+
+

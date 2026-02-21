@@ -1,0 +1,15 @@
+# Database
+psycopg2-binary==2.9.9
+
+# Kafka
+confluent-kafka==2.3.0
+
+# Data processing
+pandas==2.2.2
+numpy==1.26.4
+
+# API requests 
+requests==2.31.0
+
+# Serialization
+python-dotenv==1.0.1
